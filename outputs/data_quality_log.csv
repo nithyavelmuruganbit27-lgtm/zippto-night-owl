@@ -1,0 +1,8 @@
+check,rows,treatment
+Raw order rows,340249,Input orders.csv row count
+Duplicate order IDs removed,3702,One transaction row retained per order_id after timestamp/city normalization
+Raw UTC timestamp rows,102224,source_system=legacy_pos; convert UTC to Asia/Kolkata
+Test rows excluded,900,is_test=True; 900 unique rows excluded after deduplication
+Cancelled rows excluded,8661,CANCELLED rows excluded after deduplication and test-order removal
+Refund rows retained for linkage,10005,REFUNDED rows; negative GMV linked via -R suffix
+Clean delivered orders,316981,"DELIVERED only, deduplicated, non-test"

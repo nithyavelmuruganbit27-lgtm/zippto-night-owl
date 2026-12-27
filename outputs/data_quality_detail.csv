@@ -1,0 +1,7 @@
+issue,raw_rows_affected,fix
+City spelling variants corrected,101201,Normalize case/whitespace and map Bangalore/BLR/Bombay/Gurgaon/Hyd aliases to canonical cities
+Raw rows flagged as test,917,917 raw rows flagged; 900 remain after order_id deduplication and are excluded
+UTC rows converted to IST,102224,legacy_pos/Z-stamped rows converted from UTC to Asia/Kolkata before hour classification
+Refund transaction rows,10128,Negative-GMV refund rows linked to parent order using -R suffix; excluded from order count and subtracted from GMV
+Cancelled rows excluded,8661,"8,661 non-test cancelled rows after deduplication; excluded from delivered-order metrics"
+Unmapped city values after normalization,0,Expected zero; investigate any nonzero value
